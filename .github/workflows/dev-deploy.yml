@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       project_ref:
-        description: Branch, tag, or commit from github-ci-cd-project-repo
+        description: Branch, tag, or commit from cicd-sample-project
         required: true
         default: main
         type: string
@@ -18,7 +18,7 @@ concurrency:
 
 env:
   REGISTRY: ghcr.io
-  PROJECT_REPOSITORY: ${{ github.repository_owner }}/github-ci-cd-project-repo
+  PROJECT_REPOSITORY: ${{ github.repository_owner }}/cicd-sample-project
 
 jobs:
   quality:
